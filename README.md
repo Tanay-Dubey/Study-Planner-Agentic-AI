@@ -100,6 +100,7 @@ better observability and debugging.
 interface.
 
 ## 🚀 Key Features
+
 * Stateful Conversational Memory: Uses LangGraph to maintain a "shared memory board," allowing agents to remember past messages and context throughout the conversation.
 
 * Multi-Agent Orchestration: Features specialized agents (Input, Router, Clarification, SQL, and RAG) that work together like a team to handle different types of student queries.
