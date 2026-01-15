@@ -1,0 +1,12 @@
+streamlit
+langchain
+langchain-community
+langchain-groq
+langchain-ollama
+chromadb
+pdfplumber
+pandas
+psycopg2-binary
+pydantic
+langgraph
+langsmith
